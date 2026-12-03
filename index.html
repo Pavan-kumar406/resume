@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavankumar - Portfolio</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1b365d;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #2c5282;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            padding: 6px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background-color: #63b3ed;
+            color: #111;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 28px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        h2 {
+            color: #1b365d;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 6px;
+            margin: 20px 0 12px;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+        }
+
+        th,
+        td {
+            border: 1px solid #cbd5e0;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #edf2f7;
+            color: #1b365d;
+        }
+
+        button {
+            margin-top: 18px;
+            padding: 10px 18px;
+            background-color: #1b365d;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #2c5282;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            color: #555;
+            font-size: 0.9rem;
+        }
+
+        .page {
+            display: none;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        @media print {
+            nav, button, footer {
+                display: none;
+            }
+
+            .page {
+                display: none !important;
+            }
+
+            #resume {
+                display: block !important;
+            }
+
+            .container {
+                box-shadow: none;
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="pageHeader">
+        <h1>Pavankumar</h1>
+        <p>3rd Year Engineering Student at VCET</p>
+    </header>
+
+    <nav>
+        <a data-page="home" class="active">Home</a>
+        <a data-page="resume">Resume</a>
+        <a data-page="biodata">Bio-Data</a>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <main class="container page active" id="home">
+
+        <h2>Welcome</h2>
+
+        <p id="greeting">
+            Hello! Explore my Resume and Bio-Data using the navigation bar above.
+        </p>
+
+        <p>
+            <strong>Phone:</strong> 9019560192 |
+            <strong>Email:</strong> pavankumarin1718@gmail.com
+        </p>
+
+        <button id="highlightBtn">
+            Highlight Academic Summary
+        </button>
+
+        <div id="summaryBox"
+             style="display:none; margin-top:15px; padding:12px; background:#ebf8ff; border-left:4px solid #3182ce;">
+
+            Scored Distinction in both SSLC and PUC; currently pursuing 3rd year at VCET.
+
+        </div>
+
+    </main>
+
+    <!-- RESUME PAGE -->
+    <main class="container page" id="resume">
+
+        <h2>Career Objective</h2>
+
+        <p>
+            3rd-year engineering student at VCET looking for opportunities
+            to apply my problem-solving skills in software development.
+        </p>
+
+        <h2>Education</h2>
+
+        <table>
+            <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Result</th>
+            </tr>
+
+            <tr>
+                <td>B.E. / B.Tech (3rd Year - Pursuing)</td>
+                <td>VCET</td>
+                <td>In Progress</td>
+            </tr>
+
+            <tr>
+                <td>PUC (Class XII)</td>
+                <td>GPUC BETTAMPADY</td>
+                <td>Distinction</td>
+            </tr>
+
+            <tr>
+                <td>SSLC (Class X)</td>
+                <td>GHS UPPALIGE</td>
+                <td>Distinction</td>
+            </tr>
+        </table>
+
+        <h2>Technical Skills</h2>
+
+        <ul>
+            <li>Programming Languages: C</li>
+            <li>Web Basics: HTML, CSS, JavaScript, jQuery</li>
+        </ul>
+
+        <button onclick="window.print()">
+            Print / Save Resume as PDF
+        </button>
+
+    </main>
+
+    <!-- BIO-DATA PAGE -->
+    <main class="container page" id="biodata">
+
+        <h2>Personal Details</h2>
+
+        <table>
+            <tr>
+                <th>Full Name</th>
+                <td>Pavankumar</td>
+            </tr>
+
+            <tr>
+                <th>Current Academic Level</th>
+                <td>3rd Year Student, VCET</td>
+            </tr>
+
+            <tr>
+                <th>CGPA</th>
+                <td>8.3</td>
+            </tr>
+
+            <tr>
+                <th>University</th>
+                <td>VTU</td>
+            </tr>
+
+            <tr>
+                <th>SSLC Performance</th>
+                <td>Distinction</td>
+            </tr>
+
+            <tr>
+                <th>PUC Performance</th>
+                <td>Distinction</td>
+            </tr>
+
+            <tr>
+                <th>Technical Skills</th>
+                <td>C Programming, C++, Java</td>
+            </tr>
+
+            <tr>
+                <th>Mobile Number</th>
+                <td>9019560192</td>
+            </tr>
+
+            <tr>
+                <th>Email Address</th>
+                <td>pavankumarin1718@gmail.com</td>
+            </tr>
+
+            <tr>
+                <th>Languages Known</th>
+                <td>English, Kannada, Hindi</td>
+            </tr>
+        </table>
+
+    </main>
+
+    <footer>
+        &copy; 2026 Pavankumar
+    </footer>
+
+    <!-- JAVASCRIPT / JQUERY -->
+    <script>
+        $(document).ready(function () {
+
+            var headers = {
+                home: {
+                    title: "Pavankumar",
+                    sub: "3rd Year Engineering Student at VCET"
+                },
+
+                resume: {
+                    title: "Pavankumar",
+                    sub: "Phone: 9019560192 | Email: pavankumarin1718@gmail.com"
+                },
+
+                biodata: {
+                    title: "Bio-Data",
+                    sub: "Personal & Academic Profile of Pavankumar"
+                }
+            };
+
+            // Navigation
+            $("nav a").on("click", function () {
+
+                var page = $(this).data("page");
+
+                $("nav a").removeClass("active");
+                $(this).addClass("active");
+
+                $(".page").removeClass("active");
+                $("#" + page).addClass("active");
+
+                $("#pageHeader h1").text(headers[page].title);
+                $("#pageHeader p").text(headers[page].sub);
+
+            });
+
+            // Highlight Academic Summary
+            $("#highlightBtn").on("click", function () {
+                $("#summaryBox").slideToggle(300);
+            });
+
+            // Table Row Hover Effect
+            $("table tr").hover(
+                function () {
+                    $(this).css("background-color", "#f7fafc");
+                },
+
+                function () {
+                    $(this).css("background-color", "");
+                }
+            );
+
+        });
+    </script>
+
+</body>
+</html>
+
